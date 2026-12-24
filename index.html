@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduHub — คลังสื่อการสอนออนไลน์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">📚</span>
+        <span>Edu<strong>Hub</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">หน้าแรก</a>
+        <a href="downloads.html">ดาวน์โหลด</a>
+        <a href="media.html">สื่อการสอน</a>
+        <a href="videos.html">วิดีโอ</a>
+        <a href="others.html">อื่นๆ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="สลับธีม">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="เมนู">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="badge">✨ แหล่งรวมสื่อคุณภาพฟรี</span>
+      <h1>คลังสื่อการสอน<br><span class="gradient-text">ออนไลน์ครบวงจร</span></h1>
+      <p>ดาวน์โหลดสไลด์ ใบงาน สื่อมัลติมีเดีย และวิดีโอการสอนคุณภาพสูง<br>สำหรับครูและนักเรียนทุกระดับชั้น</p>
+      <div class="hero-buttons">
+        <a href="media.html" class="btn btn-primary">เริ่มต้นใช้งาน →</a>
+        <a href="downloads.html" class="btn btn-ghost">ดูไฟล์ดาวน์โหลด</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,200+</strong><span>สื่อการสอน</span></div>
+        <div><strong>350+</strong><span>วิดีโอ</span></div>
+        <div><strong>50K+</strong><span>ผู้ใช้งาน</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>หมวดหมู่ยอดนิยม</h2>
+        <p>เลือกหมวดที่คุณต้องการได้เลย</p>
+      </div>
+      <div class="grid grid-4">
+        <a href="downloads.html" class="cat-card">
+          <div class="cat-icon" style="background:#e0e7ff;color:#4f46e5">⬇️</div>
+          <h3>ไฟล์ดาวน์โหลด</h3>
+          <p>ใบงาน สไลด์ และเอกสารพร้อมใช้</p>
+        </a>
+        <a href="media.html" class="cat-card">
+          <div class="cat-icon" style="background:#fce7f3;color:#db2777">🎨</div>
+          <h3>สื่อการสอน</h3>
+          <p>สื่อมัลติมีเดียและภาพประกอบ</p>
+        </a>
+        <a href="videos.html" class="cat-card">
+          <div class="cat-icon" style="background:#dcfce7;color:#16a34a">🎬</div>
+          <h3>วิดีโอการสอน</h3>
+          <p>บทเรียนวิดีโอคุณภาพสูง</p>
+        </a>
+        <a href="others.html" class="cat-card">
+          <div class="cat-icon" style="background:#fef3c7;color:#d97706">📦</div>
+          <h3>อื่นๆ</h3>
+          <p>เครื่องมือและแหล่งเรียนรู้เพิ่มเติม</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>สื่อแนะนำสัปดาห์นี้</h2>
+        <p>คัดสรรสื่อยอดนิยมมาให้คุณ</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">📐</div>
+          <div class="card-body">
+            <span class="tag">คณิตศาสตร์</span>
+            <h3>ชุดใบงานเรขาคณิต ม.ต้น</h3>
+            <p>ใบงานพร้อมเฉลย 20 ชุด ครอบคลุมเนื้อหาหลัก</p>
+            <a href="downloads.html" class="card-link">ดาวน์โหลด →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#ec4899,#f43f5e)">🔬</div>
+          <div class="card-body">
+            <span class="tag">วิทยาศาสตร์</span>
+            <h3>สไลด์ปฏิกิริยาเคมี</h3>
+            <p>สไลด์นำเสนอพร้อมแอนิเมชัน 45 หน้า</p>
+            <a href="media.html" class="card-link">ดูสื่อ →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#10b981,#06b6d4)">🌏</div>
+          <div class="card-body">
+            <span class="tag">สังคมศึกษา</span>
+            <h3>วิดีโอภูมิศาสตร์ไทย</h3>
+            <p>สารคดีสั้น 12 ตอน ความยาวตอนละ 8 นาที</p>
+            <a href="videos.html" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>พร้อมเริ่มต้นการสอนที่ดียิ่งขึ้น?</h2>
+        <p>เข้าถึงสื่อการสอนคุณภาพได้ฟรี ไม่ต้องสมัครสมาชิก</p>
+        <a href="media.html" class="btn btn-light">เลือกดูสื่อทั้งหมด →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-icon">📚</span> Edu<strong>Hub</strong></a>
+        <p class="footer-desc">คลังสื่อการสอนออนไลน์สำหรับครูและนักเรียนไทย</p>
+      </div>
+      <div class="footer-links">
+        <h4>หมวดหมู่</h4>
+        <a href="downloads.html">ไฟล์ดาวน์โหลด</a>
+        <a href="media.html">สื่อการสอน</a>
+        <a href="videos.html">วิดีโอ</a>
+        <a href="others.html">อื่นๆ</a>
+      </div>
+      <div class="footer-links">
+        <h4>ติดต่อ</h4>
+        <a href="#">about@eduhub.th</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="container copyright">© 2025 EduHub. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

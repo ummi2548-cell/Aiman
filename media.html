@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สื่อการสอน — EduHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">📚</span> Edu<strong>Hub</strong></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">หน้าแรก</a>
+        <a href="downloads.html">ดาวน์โหลด</a>
+        <a href="media.html" class="active">สื่อการสอน</a>
+        <a href="videos.html">วิดีโอ</a>
+        <a href="others.html">อื่นๆ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="badge">🎨 หมวดสื่อการสอน</span>
+      <h1>สื่อการสอน</h1>
+      <p>สื่อมัลติมีเดีย ภาพประกอบ และInteractive Media</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 ค้นหาสื่อ...">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="ภาพ">ภาพประกอบ</button>
+          <button class="filter-btn" data-filter="Interactive">Interactive</button>
+          <button class="filter-btn" data-filter="มัลติมีเดีย">มัลติมีเดีย</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="itemGrid">
+        <article class="card" data-cat="ภาพ" data-title="ภาพประกอบระบบสุริยะ">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#1e3a8a,#7c3aed)">🪐</div>
+          <div class="card-body">
+            <span class="tag">ภาพประกอบ</span>
+            <h3>ภาพประกอบระบบสุริยะ</h3>
+            <p>ความละเอียด 4K · ใช้ในสไลด์ได้</p>
+            <a href="#" class="card-link">ดูรายละเอียด →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="Interactive" data-title="Interactive กราฟ">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">📊</div>
+          <div class="card-body">
+            <span class="tag">Interactive</span>
+            <h3>Interactive กราฟคณิตศาสตร์</h3>
+            <p>กราฟโต้ตอบได้ ปรับค่าได้อิสระ</p>
+            <a href="#" class="card-link">เปิดใช้งาน →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="มัลติมีเดีย" data-title="มัลติมีเดียประวัติศาสตร์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">🏛️</div>
+          <div class="card-body">
+            <span class="tag">มัลติมีเดีย</span>
+            <h3>มัลติมีเดียประวัติศาสตร์</h3>
+            <p>ไทม์ไลน์Interactive พร้อมเสียงบรรยาย</p>
+            <a href="#" class="card-link">ดูรายละเอียด →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ภาพ" data-title="ภาพประกอบเซลล์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#10b981,#06b6d4)">🧬</div>
+          <div class="card-body">
+            <span class="tag">ภาพประกอบ</span>
+            <h3>ภาพประกอบเซลล์生物学</h3>
+            <p>แผนภาพ 3D แยกส่วนประกอบชัดเจน</p>
+            <a href="#" class="card-link">ดูรายละเอียด →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="Interactive" data-title="Interactive แบบทดสอบ">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">🧩</div>
+          <div class="card-body">
+            <span class="tag">Interactive</span>
+            <h3>Interactive แบบทดสอบ</h3>
+            <p>แบบทดสอบออนไลน์พร้อมตรวจคำตอบอัตโนมัติ</p>
+            <a href="#" class="card-link">เริ่มทำ →</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="มัลติมีเดีย" data-title="มัลติมีเดียดนตรี">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#f43f5e,#f59e0b)">🎵</div>
+          <div class="card-body">
+            <span class="tag">มัลติมีเดีย</span>
+            <h3>มัลติมีเดียเครื่องดนตรี</h3>
+            <p>เสียงตัวอย่างเครื่องดนตรีไทย-สากล</p>
+            <a href="#" class="card-link">ฟังตัวอย่าง →</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" style="display:none">ไม่พบสื่อที่ค้นหา 😕</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container copyright">© 2025 EduHub. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

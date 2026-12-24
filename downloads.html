@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ไฟล์ดาวน์โหลด — EduHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">📚</span> Edu<strong>Hub</strong></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">หน้าแรก</a>
+        <a href="downloads.html" class="active">ดาวน์โหลด</a>
+        <a href="media.html">สื่อการสอน</a>
+        <a href="videos.html">วิดีโอ</a>
+        <a href="others.html">อื่นๆ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="badge">⬇️ หมวดดาวน์โหลด</span>
+      <h1>ไฟล์ดาวน์โหลด</h1>
+      <p>ใบงาน สไลด์presentation และเอกสารพร้อมใช้งาน ฟรี!</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 ค้นหาไฟล์...">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="ใบงาน">ใบงาน</button>
+          <button class="filter-btn" data-filter="สไลด์">สไลด์</button>
+          <button class="filter-btn" data-filter="เอกสาร">เอกสาร</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="itemGrid">
+        <article class="card" data-cat="ใบงาน" data-title="ใบงานคณิตศาสตร์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">📐</div>
+          <div class="card-body">
+            <span class="tag">ใบงาน</span>
+            <h3>ใบงานเรขาคณิต ม.ต้น</h3>
+            <p>ไฟล์ PDF · 20 ชุด พร้อมเฉลย</p>
+            <a href="https://drive.google.com/file/d/1iy9qzOa8EYcQX5pbQlta6E9V0QbikS0S/view?usp=sharing" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="สไลด์" data-title="สไลด์วิทยาศาสตร์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#ec4899,#f43f5e)">🔬</div>
+          <div class="card-body">
+            <span class="tag">สไลด์</span>
+            <h3>สไลด์ปฏิกิริยาเคมี</h3>
+            <p>PPTX · 45 หน้า พร้อมแอนิเมชัน</p>
+            <a href="#" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="เอกสาร" data-title="เอกสารประวัติศาสตร์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#f59e0b,#f97316)">📜</div>
+          <div class="card-body">
+            <span class="tag">เอกสาร</span>
+            <h3>เอกสารประวัติศาสตร์ไทย</h3>
+            <p>PDF · สรุปเนื้อหา 30 หน้า</p>
+            <a href="#" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ใบงาน" data-title="ใบงานภาษาอังกฤษ">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#10b981,#06b6d4)">🔤</div>
+          <div class="card-body">
+            <span class="tag">ใบงาน</span>
+            <h3>ใบงานไวยากรณ์อังกฤษ</h3>
+            <p>PDF · 15 ชุด ระดับbeginner–intermediate</p>
+            <a href="#" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="สไลด์" data-title="สไลด์ภูมิศาสตร์">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">🌏</div>
+          <div class="card-body">
+            <span class="tag">สไลด์</span>
+            <h3>สไลด์ภูมิศาสตร์โลก</h3>
+            <p>PPTX · 60 หน้า ภาพประกอบคมชัด</p>
+            <a href="#" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="เอกสาร" data-title="เอกสารคู่มือครู">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#a855f7,#ec4899)">📘</div>
+          <div class="card-body">
+            <span class="tag">เอกสาร</span>
+            <h3>คู่มือครูฉบับย่อ</h3>
+            <p>PDF · แนวทางการจัดการเรียนการสอน</p>
+            <a href="#" class="btn btn-primary btn-sm">ดาวน์โหลด</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" style="display:none">ไม่พบไฟล์ที่ค้นหา 😕</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container copyright">© 2025 EduHub. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

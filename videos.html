@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>วิดีโอการสอน — EduHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">📚</span> Edu<strong>Hub</strong></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">หน้าแรก</a>
+        <a href="downloads.html">ดาวน์โหลด</a>
+        <a href="media.html">สื่อการสอน</a>
+        <a href="videos.html" class="active">วิดีโอ</a>
+        <a href="others.html">อื่นๆ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="badge">🎬 หมวดวิดีโอ</span>
+      <h1>วิดีโอการสอน</h1>
+      <p>บทเรียนวิดีโอคุณภาพสูง เรียนได้ทุกที่ทุกเวลา</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 ค้นหาวิดีโอ...">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="คณิตศาสตร์">คณิตศาสตร์</button>
+          <button class="filter-btn" data-filter="วิทยาศาสตร์">วิทยาศาสตร์</button>
+          <button class="filter-btn" data-filter="ภาษา">ภาษา</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="itemGrid">
+        <article class="card video-card" data-cat="คณิตศาสตร์" data-title="วิดีโอแคลคูลัส">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">
+            <span class="play-btn">▶</span>
+            <span class="duration">12:34</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">คณิตศาสตร์</span>
+            <h3>พื้นฐานแคลคูลัส ตอนที่ 1</h3>
+            <p>เข้าใจลิมิตและอนุพันธ์แบบง่ายๆ</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="วิทยาศาสตร์" data-title="วิดีโอเคมี">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#ec4899,#f43f5e)">
+            <span class="play-btn">▶</span>
+            <span class="duration">08:20</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">วิทยาศาสตร์</span>
+            <h3>ปฏิกิริยาเคมีในชีวิตประจำวัน</h3>
+            <p>ทดลองง่ายๆ ที่บ้านได้</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="ภาษา" data-title="วิดีโอภาษาอังกฤษ">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#10b981,#06b6d4)">
+            <span class="play-btn">▶</span>
+            <span class="duration">15:05</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">ภาษา</span>
+            <h3>ภาษาอังกฤษเพื่อการสื่อสาร</h3>
+            <p>บทสนทนาประจำวัน 20 สถานการณ์</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="วิทยาศาสตร์" data-title="วิดีโอฟิสิกส์">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">
+            <span class="play-btn">▶</span>
+            <span class="duration">10:48</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">วิทยาศาสตร์</span>
+            <h3>ฟิสิกส์ของการเคลื่อนที่</h3>
+            <p>อธิบายด้วยแอนิเมชันเข้าใจง่าย</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="คณิตศาสตร์" data-title="วิดีโอเรขาคณิต">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#a855f7,#ec4899)">
+            <span class="play-btn">▶</span>
+            <span class="duration">09:15</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">คณิตศาสตร์</span>
+            <h3>เรขาคณิตวิเคราะห์เบื้องต้น</h3>
+            <p>เส้นตรง วงกลม และภาคตัดกรวย</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+
+        <article class="card video-card" data-cat="ภาษา" data-title="วิดีโอภาษาไทย">
+          <div class="card-thumb video-thumb" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
+            <span class="play-btn">▶</span>
+            <span class="duration">07:30</span>
+          </div>
+          <div class="card-body">
+            <span class="tag">ภาษา</span>
+            <h3>วรรณคดีไทยสมัยใหม่</h3>
+            <p>วิเคราะห์บทประพันธ์สำคัญ</p>
+            <a href="#" class="card-link">ดูวิดีโอ →</a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" style="display:none">ไม่พบวิดีโอที่ค้นหา 😕</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container copyright">© 2025 EduHub. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
